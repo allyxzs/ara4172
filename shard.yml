@@ -1,0 +1,10 @@
+name: ara4172
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Traveling with Your Pet Caregiver — Daily-care assistant for traveling with your pet with a checklist, notes and warning signs (ARA 4172, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4172:
+    main: src/main.cr
