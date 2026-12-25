@@ -1,0 +1,33 @@
+{
+ "n": 4172,
+ "name": "Traveling with Your Pet Caregiver",
+ "function": "Daily-care assistant for traveling with your pet with a checklist, notes and warning signs",
+ "palette": "#60a5fa",
+ "layout": "ribbon",
+ "port": 41720,
+ "defaults": [
+  18.0,
+  8.0,
+  3.0,
+  4.0
+ ],
+ "result": [
+  10.0,
+  2.5,
+  18.0,
+  44.44
+ ],
+ "inputs": [
+  "Checklist items",
+  "Checked today",
+  "Checks per day",
+  "Days in this cycle"
+ ],
+ "outputs": [
+  "Items still open",
+  "Needed per day",
+  "Projected checked",
+  "Checked so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"22\" y=\"42\" width=\"76\" height=\"52\" rx=\"12\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"8\"/><path d=\"M44 42 v-8 a16 16 0 0 1 32 0 v8\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"8\"/><circle cx=\"60\" cy=\"68\" r=\"10\" fill=\"#60a5fa\"/></svg>"
+}
